@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="Eldiven & Koruyucu">
+  <rect width="400" height="400" rx="24" fill="#F0EBE0"/>
+  <circle cx="200" cy="185" r="120" fill="#E4EBD9"/>
+  
+      <path d="M165 270 L165 190 Q165 170 180 170 L180 150 Q180 138 190 138 Q200 138 200 150 L200 168 Q205 138 215 140 Q225 142 220 168 L222 168 Q232 148 242 152 Q250 156 244 176 L246 190 Q248 220 235 270 Z" fill="#4F6B3A" opacity="0.9"/>
+    
+  <text x="200" y="360" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" fill="#14170F" opacity="0.55">Eldiven & Koruyucu</text>
+</svg>

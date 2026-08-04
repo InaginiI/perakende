@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="Çöp Kovaları">
+  <rect width="400" height="400" rx="24" fill="#F0EBE0"/>
+  <circle cx="200" cy="185" r="118" fill="#E4EBD9"/>
+  <g transform="translate(140,125) scale(5)" fill="none" stroke="#435C31" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M10 11v6"/><path d="M14 11v6"/><path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6"/><path d="M3 6h18"/><path d="M8 6V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/></g>
+  <text x="200" y="360" text-anchor="middle" font-family="Arial, sans-serif" font-size="19" fill="#14170F" opacity="0.55">Çöp Kovaları</text>
+</svg>

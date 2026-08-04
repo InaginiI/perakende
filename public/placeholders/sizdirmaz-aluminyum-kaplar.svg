@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="Sızdırmaz & Alüminyum Kaplar">
+  <rect width="400" height="400" rx="24" fill="#F0EBE0"/>
+  <circle cx="200" cy="185" r="120" fill="#E4EBD9"/>
+  
+      <path d="M150 170 L250 170 L240 280 Q200 296 160 280 Z" fill="#4F6B3A" opacity="0.9"/>
+      <ellipse cx="200" cy="170" rx="50" ry="14" fill="#86A461"/>
+    
+  <text x="200" y="360" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" fill="#14170F" opacity="0.55">Sızdırmaz & Alüminyum Kaplar</text>
+</svg>

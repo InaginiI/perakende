@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="Poşetler">
+  <rect width="400" height="400" rx="24" fill="#F0EBE0"/>
+  <circle cx="200" cy="185" r="120" fill="#E4EBD9"/>
+  
+      <path d="M150 150 L250 150 L262 320 Q200 340 138 320 Z" fill="#4F6B3A" opacity="0.9"/>
+      <rect x="170" y="130" width="60" height="26" rx="13" fill="none" stroke="#4F6B3A" stroke-width="8"/>
+    
+  <text x="200" y="360" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" fill="#14170F" opacity="0.55">Poşetler</text>
+</svg>
